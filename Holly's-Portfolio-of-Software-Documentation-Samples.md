@@ -15,7 +15,7 @@ Here is my documentation
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=9bgvYwiwOcg">
-         <img src="https://github.com/HollyCParker/user-documentation-holly/blob/main/R.jpg" style="width:100%;">
+         <img src="https://github.com/HollyCParker/user-documentation-holly/blob/main/R (1).jpg" style="width:100%;">
       </a>
 </div>
 
